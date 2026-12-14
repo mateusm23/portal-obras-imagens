@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-14T20:22:00+00:00",
+  "gerado_em": "2026-12-14T20:29:19+00:00",
   "repo": "mateusm23/portal-obras-imagens",
   "branch": "main",
-  "total": 329,
+  "total": 347,
   "arquivos": [
     {
       "obra": "AURA",
@@ -927,6 +927,132 @@
       "ordem": 1,
       "name": "recorte_1188x554.png",
       "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/foto_capa/recorte_1188x554.png"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 1,
+      "name": "01. Ilhas para suporte das cancelas..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/01.%20Ilhas%20para%20suporte%20das%20cancelas..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 2,
+      "name": "02. Pet Place..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/02.%20Pet%20Place..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 3,
+      "name": "03. PicNic..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/03.%20PicNic..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 4,
+      "name": "04. Regularização dos Canteiros do Clube..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/04.%20Regulariza%C3%A7%C3%A3o%20dos%20Canteiros%20do%20Clube..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 5,
+      "name": "05. Regularização dos Canteiros do Clube..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/05.%20Regulariza%C3%A7%C3%A3o%20dos%20Canteiros%20do%20Clube..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 6,
+      "name": "06. Regularização dos Canteiros do Clube..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/06.%20Regulariza%C3%A7%C3%A3o%20dos%20Canteiros%20do%20Clube..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 7,
+      "name": "07. Instalação dos Gradis de Fechamento..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/07.%20Instala%C3%A7%C3%A3o%20dos%20Gradis%20de%20Fechamento..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 8,
+      "name": "09. Instalações Elétricas Externas..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/09.%20Instala%C3%A7%C3%B5es%20El%C3%A9tricas%20Externas..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 9,
+      "name": "09. Piscina à Noite..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/09.%20Piscina%20%C3%A0%20Noite..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 10,
+      "name": "10. Reposicionamento dos Ramais de Esgoto..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/10.%20Reposicionamento%20dos%20Ramais%20de%20Esgoto..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 11,
+      "name": "11. Reparo nas Guias..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/11.%20Reparo%20nas%20Guias..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 12,
+      "name": "12. Checklist Gerenciadora..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/12.%20Checklist%20Gerenciadora..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 13,
+      "name": "13. Checklist Gerenciadora..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/13.%20Checklist%20Gerenciadora..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 14,
+      "name": "14. Checklist Gerenciadora..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/14.%20Checklist%20Gerenciadora..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 15,
+      "name": "15. Checklist Gerenciadora..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/15.%20Checklist%20Gerenciadora..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 16,
+      "name": "16. Checklist Gerenciadora..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/16.%20Checklist%20Gerenciadora..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 17,
+      "name": "17. Reparos após Checklist da Gerenciadora..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/17.%20Reparos%20ap%C3%B3s%20Checklist%20da%20Gerenciadora..jpg"
+    },
+    {
+      "obra": "GUAYA",
+      "tipo": "fotos_andamento",
+      "ordem": 18,
+      "name": "18. Reparos após Checklist da Gerenciadora..jpg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/18.%20Reparos%20ap%C3%B3s%20Checklist%20da%20Gerenciadora..jpg"
     },
     {
       "obra": "INES",
