@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-11-21T18:13:38+00:00",
+  "gerado_em": "2026-12-14T20:22:00+00:00",
   "repo": "mateusm23/portal-obras-imagens",
   "branch": "main",
-  "total": 347,
+  "total": 329,
   "arquivos": [
     {
       "obra": "AURA",
@@ -927,132 +927,6 @@
       "ordem": 1,
       "name": "recorte_1188x554.png",
       "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/foto_capa/recorte_1188x554.png"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 1,
-      "name": "01. Vista Interna do Condomínio..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/01.%20Vista%20Interna%20do%20Condom%C3%ADnio..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 2,
-      "name": "02. Vista Interna do Condomínio..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/02.%20Vista%20Interna%20do%20Condom%C3%ADnio..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 3,
-      "name": "03. Rotatória na Entrada do Condomínio..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/03.%20Rotat%C3%B3ria%20na%20Entrada%20do%20Condom%C3%ADnio..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 4,
-      "name": "04. Portaria..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/04.%20Portaria..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 5,
-      "name": "05. Vista Interna do Clube..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/05.%20Vista%20Interna%20do%20Clube..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 6,
-      "name": "06. Piscina Adulto..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/06.%20Piscina%20Adulto..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 7,
-      "name": "07. Playground - Piso..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/07.%20Playground%20-%20Piso..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 8,
-      "name": "08. Regularização dos Canteiros..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/08.%20Regulariza%C3%A7%C3%A3o%20dos%20Canteiros..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 9,
-      "name": "09. Bangalôs da Piscina..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/09.%20Bangal%C3%B4s%20da%20Piscina..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 10,
-      "name": "10. Administração - Recepção..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/10.%20Administra%C3%A7%C3%A3o%20-%20Recep%C3%A7%C3%A3o..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 11,
-      "name": "11. Espaço Gourmet..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/11.%20Espa%C3%A7o%20Gourmet..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 12,
-      "name": "12. Portaria - Vista Interna..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/12.%20Portaria%20-%20Vista%20Interna..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 13,
-      "name": "13. PicNic - Escada de Acesso..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/13.%20PicNic%20-%20Escada%20de%20Acesso..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 14,
-      "name": "14. Pet Place..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/14.%20Pet%20Place..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 15,
-      "name": "15. Execução dos Desvios nos Ramais de Esgoto..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/15.%20Execu%C3%A7%C3%A3o%20dos%20Desvios%20nos%20Ramais%20de%20Esgoto..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 16,
-      "name": "16. Checklist da Gerenciadora - Reboco Oco..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/16.%20Checklist%20da%20Gerenciadora%20-%20Reboco%20Oco..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 17,
-      "name": "17. Checklist da Gerenciadora - Piso sem Caimento..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/17.%20Checklist%20da%20Gerenciadora%20-%20Piso%20sem%20Caimento..jpg"
-    },
-    {
-      "obra": "GUAYA",
-      "tipo": "fotos_andamento",
-      "ordem": 18,
-      "name": "18. Checklist da Gerenciadora - Piso Vinílico Descolando..jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GUAYA/fotos_andamento/18.%20Checklist%20da%20Gerenciadora%20-%20Piso%20Vin%C3%ADlico%20Descolando..jpg"
     },
     {
       "obra": "INES",
