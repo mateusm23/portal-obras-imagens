@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-17T16:53:10+00:00",
+  "gerado_em": "2026-12-17T17:53:02+00:00",
   "repo": "mateusm23/portal-obras-imagens",
   "branch": "main",
-  "total": 350,
+  "total": 332,
   "arquivos": [
     {
       "obra": "AURA",
@@ -801,132 +801,6 @@
       "ordem": 1,
       "name": "Captura de tela 2026-07-27 093257.png",
       "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/foto_capa/Captura%20de%20tela%202026-07-27%20093257.png"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 1,
-      "name": "01 - ÁREA EXTERNA DA OBRA.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/01%20-%20%C3%81REA%20EXTERNA%20DA%20OBRA.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 2,
-      "name": "02 - ÁREA EXTERNA - PISCINA.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/02%20-%20%C3%81REA%20EXTERNA%20-%20PISCINA.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 3,
-      "name": "03 - ÁREA DO PLAYGROUND.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/03%20-%20%C3%81REA%20DO%20PLAYGROUND.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 4,
-      "name": "04 - APLICAÇÃO DE TEXTURA NA FACHADA.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/04%20-%20APLICA%C3%87%C3%83O%20DE%20TEXTURA%20NA%20FACHADA.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 5,
-      "name": "05 - INSTALAÇÃO DA PALIÇADA.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/05%20-%20INSTALA%C3%87%C3%83O%20DA%20PALI%C3%87ADA.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 6,
-      "name": "06 - EXECUÇÃO DO MURO.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/06%20-%20EXECU%C3%87%C3%83O%20DO%20MURO.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 7,
-      "name": "07 - EXECUÇÃO DA COBERTURA METÁLICA.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/07%20-%20EXECU%C3%87%C3%83O%20DA%20COBERTURA%20MET%C3%81LICA.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 8,
-      "name": "08 - INSTALAÇÃO DA REDE DE GÁS.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/08%20-%20INSTALA%C3%87%C3%83O%20DA%20REDE%20DE%20G%C3%81S.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 9,
-      "name": "09 - RECEBIMENTO DO GERADOR.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/09%20-%20RECEBIMENTO%20DO%20GERADOR.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 10,
-      "name": "10 - INSTALAÇÃO DA PISCINA.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/10%20-%20INSTALA%C3%87%C3%83O%20DA%20PISCINA.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 11,
-      "name": "11 - IMPERMEABILIZAÇÃO DA COZINHA INDÚSTRIAL.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/11%20-%20IMPERMEABILIZA%C3%87%C3%83O%20DA%20COZINHA%20IND%C3%9ASTRIAL.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 12,
-      "name": "12 - EMASSAMENTO NAS PAREDES DO HALL.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/12%20-%20EMASSAMENTO%20NAS%20PAREDES%20DO%20HALL.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 13,
-      "name": "13 - APARTAMENTO MODELO.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/13%20-%20APARTAMENTO%20MODELO.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 14,
-      "name": "14 - INSTALAÇÃO DA BANCADA E DA PEDRA BOSSA NOVA.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/14%20-%20INSTALA%C3%87%C3%83O%20DA%20BANCADA%20E%20DA%20PEDRA%20BOSSA%20NOVA.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 15,
-      "name": "15 - 1° DEMÃO DE PINTURA NO HALL.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/15%20-%201%C2%B0%20DEM%C3%83O%20DE%20PINTURA%20NO%20HALL.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 16,
-      "name": "16 - 2° DEMÃO DE PINTURA NAS PAREDES DOS APARTAMENTOS.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/16%20-%202%C2%B0%20DEM%C3%83O%20DE%20PINTURA%20NAS%20PAREDES%20DOS%20APARTAMENTOS.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 17,
-      "name": "17 - INSTALAÇÃO DA FECHADURA.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/17%20-%20INSTALA%C3%87%C3%83O%20DA%20FECHADURA.jpeg"
-    },
-    {
-      "obra": "GOLDEN",
-      "tipo": "fotos_andamento",
-      "ordem": 18,
-      "name": "18 - INSTALAÇÃO DAS TORNEIRAS NOS APARTAMENTOS.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/18%20-%20INSTALA%C3%87%C3%83O%20DAS%20TORNEIRAS%20NOS%20APARTAMENTOS.jpeg"
     },
     {
       "obra": "GUAYA",
