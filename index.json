@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-17T16:37:20+00:00",
+  "gerado_em": "2026-12-17T16:53:10+00:00",
   "repo": "mateusm23/portal-obras-imagens",
   "branch": "main",
-  "total": 332,
+  "total": 350,
   "arquivos": [
     {
       "obra": "AURA",
@@ -1158,6 +1158,132 @@
       "ordem": 1,
       "name": "recorte_1456x738.png",
       "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/foto_capa/recorte_1456x738.png"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 1,
+      "name": "1-Vista aérea fachada.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/1-Vista%20a%C3%A9rea%20fachada.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 2,
+      "name": "2-Vista aérea fachada.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/2-Vista%20a%C3%A9rea%20fachada.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 3,
+      "name": "3-Vista aérea fachada.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/3-Vista%20a%C3%A9rea%20fachada.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 4,
+      "name": "4-Vista aérea fachada.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/4-Vista%20a%C3%A9rea%20fachada.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 5,
+      "name": "5-Vista aérea fachada.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/5-Vista%20a%C3%A9rea%20fachada.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 6,
+      "name": "6-Rooftop.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/6-Rooftop.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 7,
+      "name": "7-Rooftop.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/7-Rooftop.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 8,
+      "name": "8-Vista aérea fachada.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/8-Vista%20a%C3%A9rea%20fachada.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 9,
+      "name": "9-Quadra.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/9-Quadra.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 10,
+      "name": "10-Lazer.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/10-Lazer.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 11,
+      "name": "11 - Fachada - Vista geral.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/11%20-%20Fachada%20-%20Vista%20geral.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 12,
+      "name": "12 - Lazer - Estrutura metálica.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/12%20-%20Lazer%20-%20Estrutura%20met%C3%A1lica.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 13,
+      "name": "13 - Lazer - Revestimento da piscina.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/13%20-%20Lazer%20-%20Revestimento%20da%20piscina.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 14,
+      "name": "14 - Lazer - Piso externo.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/14%20-%20Lazer%20-%20Piso%20externo.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 15,
+      "name": "15 - Garagem G1 - Lapidação de piso.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/15%20-%20Garagem%20G1%20-%20Lapida%C3%A7%C3%A3o%20de%20piso.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 16,
+      "name": "16 - L17 - Revestimento cerâmico do banheiro.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/16%20-%20L17%20-%20Revestimento%20cer%C3%A2mico%20do%20banheiro.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 17,
+      "name": "17 - L14 - Pintura dos apartamentos.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/17%20-%20L14%20-%20Pintura%20dos%20apartamentos.jpeg"
+    },
+    {
+      "obra": "INSIDE",
+      "tipo": "fotos_andamento",
+      "ordem": 18,
+      "name": "18 - Calçada - Preparação para assentamento de paver.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/INSIDE/fotos_andamento/18%20-%20Cal%C3%A7ada%20-%20Prepara%C3%A7%C3%A3o%20para%20assentamento%20de%20paver.jpeg"
     },
     {
       "obra": "LINK",
