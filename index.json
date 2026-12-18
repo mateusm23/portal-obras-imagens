@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-18T19:25:02+00:00",
+  "gerado_em": "2026-12-18T20:13:20+00:00",
   "repo": "mateusm23/portal-obras-imagens",
   "branch": "main",
-  "total": 347,
+  "total": 346,
   "arquivos": [
     {
       "obra": "AURA",
@@ -71,13 +71,6 @@
       "obra": "AURA",
       "tipo": "fotos_andamento",
       "ordem": 9,
-      "name": "617376_1169db5d.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/617376_1169db5d.jpeg"
-    },
-    {
-      "obra": "AURA",
-      "tipo": "fotos_andamento",
-      "ordem": 10,
       "name": "883893_dcbcadb7.jpeg",
       "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/883893_dcbcadb7.jpeg"
     },
