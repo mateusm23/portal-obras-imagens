@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-18T19:24:02+00:00",
+  "gerado_em": "2026-12-18T19:25:02+00:00",
   "repo": "mateusm23/portal-obras-imagens",
   "branch": "main",
-  "total": 337,
+  "total": 347,
   "arquivos": [
     {
       "obra": "AURA",
@@ -10,6 +10,76 @@
       "ordem": 1,
       "name": "recorte_816x413.png",
       "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/foto_capa/recorte_816x413.png"
+    },
+    {
+      "obra": "AURA",
+      "tipo": "fotos_andamento",
+      "ordem": 1,
+      "name": "85919_9f00fe92.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/85919_9f00fe92.jpeg"
+    },
+    {
+      "obra": "AURA",
+      "tipo": "fotos_andamento",
+      "ordem": 2,
+      "name": "164691_13cbd359.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/164691_13cbd359.jpeg"
+    },
+    {
+      "obra": "AURA",
+      "tipo": "fotos_andamento",
+      "ordem": 3,
+      "name": "250461_7464ec03.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/250461_7464ec03.jpeg"
+    },
+    {
+      "obra": "AURA",
+      "tipo": "fotos_andamento",
+      "ordem": 4,
+      "name": "323237_16a82949.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/323237_16a82949.jpeg"
+    },
+    {
+      "obra": "AURA",
+      "tipo": "fotos_andamento",
+      "ordem": 5,
+      "name": "339938_1fde2bcd.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/339938_1fde2bcd.jpeg"
+    },
+    {
+      "obra": "AURA",
+      "tipo": "fotos_andamento",
+      "ordem": 6,
+      "name": "406609_19cf477f.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/406609_19cf477f.jpeg"
+    },
+    {
+      "obra": "AURA",
+      "tipo": "fotos_andamento",
+      "ordem": 7,
+      "name": "457824_f42516e5.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/457824_f42516e5.jpeg"
+    },
+    {
+      "obra": "AURA",
+      "tipo": "fotos_andamento",
+      "ordem": 8,
+      "name": "494083_5f93348e.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/494083_5f93348e.jpeg"
+    },
+    {
+      "obra": "AURA",
+      "tipo": "fotos_andamento",
+      "ordem": 9,
+      "name": "617376_1169db5d.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/617376_1169db5d.jpeg"
+    },
+    {
+      "obra": "AURA",
+      "tipo": "fotos_andamento",
+      "ordem": 10,
+      "name": "883893_dcbcadb7.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/883893_dcbcadb7.jpeg"
     },
     {
       "obra": "BAILARINAS",
