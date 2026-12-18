@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-17T17:59:05+00:00",
+  "gerado_em": "2026-12-18T19:24:02+00:00",
   "repo": "mateusm23/portal-obras-imagens",
   "branch": "main",
-  "total": 340,
+  "total": 337,
   "arquivos": [
     {
       "obra": "AURA",
@@ -10,48 +10,6 @@
       "ordem": 1,
       "name": "recorte_816x413.png",
       "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/foto_capa/recorte_816x413.png"
-    },
-    {
-      "obra": "AURA",
-      "tipo": "fotos_andamento",
-      "ordem": 1,
-      "name": "119866_e07e7db9.jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/119866_e07e7db9.jpg"
-    },
-    {
-      "obra": "AURA",
-      "tipo": "fotos_andamento",
-      "ordem": 2,
-      "name": "175214_74d41206.jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/175214_74d41206.jpg"
-    },
-    {
-      "obra": "AURA",
-      "tipo": "fotos_andamento",
-      "ordem": 3,
-      "name": "270698_c9d8cb86.jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/270698_c9d8cb86.jpg"
-    },
-    {
-      "obra": "AURA",
-      "tipo": "fotos_andamento",
-      "ordem": 4,
-      "name": "479766_4b3961a4 (1).jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/479766_4b3961a4%20%281%29.jpg"
-    },
-    {
-      "obra": "AURA",
-      "tipo": "fotos_andamento",
-      "ordem": 5,
-      "name": "494096_58491b93.jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/494096_58491b93.jpg"
-    },
-    {
-      "obra": "AURA",
-      "tipo": "fotos_andamento",
-      "ordem": 6,
-      "name": "859335_b64784eb.jpg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/AURA/fotos_andamento/859335_b64784eb.jpg"
     },
     {
       "obra": "BAILARINAS",
@@ -857,6 +815,27 @@
       "ordem": 8,
       "name": "08 - INSTALAÇÃO DOS MÓVEIS.jpeg",
       "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/08%20-%20INSTALA%C3%87%C3%83O%20DOS%20M%C3%93VEIS.jpeg"
+    },
+    {
+      "obra": "GOLDEN",
+      "tipo": "fotos_andamento",
+      "ordem": 9,
+      "name": "09- ÁREA EXTERNA DA OBRA.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/09-%20%C3%81REA%20EXTERNA%20DA%20OBRA.jpeg"
+    },
+    {
+      "obra": "GOLDEN",
+      "tipo": "fotos_andamento",
+      "ordem": 10,
+      "name": "10 - INSTALAÇÃO DO AR-CONDICIONADO APARTAMENTOS.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/10%20-%20INSTALA%C3%87%C3%83O%20DO%20AR-CONDICIONADO%20APARTAMENTOS.jpeg"
+    },
+    {
+      "obra": "GOLDEN",
+      "tipo": "fotos_andamento",
+      "ordem": 11,
+      "name": "11 - APLICAÇÃO DE TEXTURA NA FACHADA.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/GOLDEN/fotos_andamento/11%20-%20APLICA%C3%87%C3%83O%20DE%20TEXTURA%20NA%20FACHADA.jpeg"
     },
     {
       "obra": "GUAYA",
