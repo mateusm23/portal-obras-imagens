@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-21T23:21:18+00:00",
+  "gerado_em": "2026-12-21T23:25:27+00:00",
   "repo": "mateusm23/portal-obras-imagens",
   "branch": "main",
-  "total": 334,
+  "total": 346,
   "arquivos": [
     {
       "obra": "AURA",
@@ -2229,6 +2229,90 @@
       "ordem": 1,
       "name": "recorte_819x415.png",
       "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/foto_capa/recorte_819x415.png"
+    },
+    {
+      "obra": "PAULISTANO",
+      "tipo": "fotos_andamento",
+      "ordem": 1,
+      "name": "01. Obra - 2026-11 - Visão geral.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/01.%20Obra%20-%202026-11%20-%20Vis%C3%A3o%20geral.jpeg"
+    },
+    {
+      "obra": "PAULISTANO",
+      "tipo": "fotos_andamento",
+      "ordem": 2,
+      "name": "02. Obra - 2026-11 - Visão geral.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/02.%20Obra%20-%202026-11%20-%20Vis%C3%A3o%20geral.jpeg"
+    },
+    {
+      "obra": "PAULISTANO",
+      "tipo": "fotos_andamento",
+      "ordem": 3,
+      "name": "03. Obra - 2026-11 - Visão geral.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/03.%20Obra%20-%202026-11%20-%20Vis%C3%A3o%20geral.jpeg"
+    },
+    {
+      "obra": "PAULISTANO",
+      "tipo": "fotos_andamento",
+      "ordem": 4,
+      "name": "04. Obra - 2026-11 - Arrasamento.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/04.%20Obra%20-%202026-11%20-%20Arrasamento.jpeg"
+    },
+    {
+      "obra": "PAULISTANO",
+      "tipo": "fotos_andamento",
+      "ordem": 5,
+      "name": "05. Obra - 2026-11 - Coroamento.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/05.%20Obra%20-%202026-11%20-%20Coroamento.jpeg"
+    },
+    {
+      "obra": "PAULISTANO",
+      "tipo": "fotos_andamento",
+      "ordem": 6,
+      "name": "06. Obra - 2026-11 - Coroamento.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/06.%20Obra%20-%202026-11%20-%20Coroamento.jpeg"
+    },
+    {
+      "obra": "PAULISTANO",
+      "tipo": "fotos_andamento",
+      "ordem": 7,
+      "name": "07. Obra - 2026-11 - Coroamento.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/07.%20Obra%20-%202026-11%20-%20Coroamento.jpeg"
+    },
+    {
+      "obra": "PAULISTANO",
+      "tipo": "fotos_andamento",
+      "ordem": 8,
+      "name": "08. Obra - 2026-11 - Coroamento.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/08.%20Obra%20-%202026-11%20-%20Coroamento.jpeg"
+    },
+    {
+      "obra": "PAULISTANO",
+      "tipo": "fotos_andamento",
+      "ordem": 9,
+      "name": "09. Obra - 2026-11 - Tirante.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/09.%20Obra%20-%202026-11%20-%20Tirante.jpeg"
+    },
+    {
+      "obra": "PAULISTANO",
+      "tipo": "fotos_andamento",
+      "ordem": 10,
+      "name": "10. Obra - 2026-11 - Tirante.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/10.%20Obra%20-%202026-11%20-%20Tirante.jpeg"
+    },
+    {
+      "obra": "PAULISTANO",
+      "tipo": "fotos_andamento",
+      "ordem": 11,
+      "name": "11. Obra - 2026-11 - Tirante.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/11.%20Obra%20-%202026-11%20-%20Tirante.jpeg"
+    },
+    {
+      "obra": "PAULISTANO",
+      "tipo": "fotos_andamento",
+      "ordem": 12,
+      "name": "12. Obra - 2026-11 - Tirante.jpeg",
+      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/12.%20Obra%20-%202026-11%20-%20Tirante.jpeg"
     },
     {
       "obra": "QUEBEC",
