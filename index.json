@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-21T20:48:11+00:00",
+  "gerado_em": "2026-12-21T23:17:14+00:00",
   "repo": "mateusm23/portal-obras-imagens",
   "branch": "main",
-  "total": 346,
+  "total": 328,
   "arquivos": [
     {
       "obra": "AURA",
@@ -1718,132 +1718,6 @@
       "ordem": 1,
       "name": "recorte_674x341.png",
       "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/foto_capa/recorte_674x341.png"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 1,
-      "name": "01. Torres - 2026-10 - Visão Geral.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/01.%20Torres%20-%202026-10%20-%20Vis%C3%A3o%20Geral.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 2,
-      "name": "02. Torres - 2026-10 - Visão Geral.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/02.%20Torres%20-%202026-10%20-%20Vis%C3%A3o%20Geral.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 3,
-      "name": "03. Área Comum - 2026-10 - Visão Geral.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/03.%20%C3%81rea%20Comum%20-%202026-10%20-%20Vis%C3%A3o%20Geral.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 4,
-      "name": "04. Área Comum - 2026-10 - Quadra.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/04.%20%C3%81rea%20Comum%20-%202026-10%20-%20Quadra.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 5,
-      "name": "05. Área Comum - 2026-10 - Quadra.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/05.%20%C3%81rea%20Comum%20-%202026-10%20-%20Quadra.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 6,
-      "name": "06. Área Comum - 2026-10 - Quadra.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/06.%20%C3%81rea%20Comum%20-%202026-10%20-%20Quadra.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 7,
-      "name": "07. Torre 1 - 2026-10 - Louças.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/07.%20Torre%201%20-%202026-10%20-%20Lou%C3%A7as.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 8,
-      "name": "08. Torre 1 - 2026-10 - Bancadas.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/08.%20Torre%201%20-%202026-10%20-%20Bancadas.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 9,
-      "name": "09. Torre 1 - 2026-10 - Metais.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/09.%20Torre%201%20-%202026-10%20-%20Metais.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 10,
-      "name": "10. Torre 1 - 2026-10 - Forro de Gesso.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/10.%20Torre%201%20-%202026-10%20-%20Forro%20de%20Gesso.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 11,
-      "name": "11. Torre 1 - 2026-10 - Portas.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/11.%20Torre%201%20-%202026-10%20-%20Portas.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 12,
-      "name": "12. Torre 2 - 2026-10 - Bancadas.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/12.%20Torre%202%20-%202026-10%20-%20Bancadas.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 13,
-      "name": "13. Torre 2 - 2026-10 - Cerâmica.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/13.%20Torre%202%20-%202026-10%20-%20Cer%C3%A2mica.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 14,
-      "name": "14. Torre 2 - 2026-10 - Cerâmica.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/14.%20Torre%202%20-%202026-10%20-%20Cer%C3%A2mica.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 15,
-      "name": "15. Torre 3 - 2026-10 - Bancadas e Louças.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/15.%20Torre%203%20-%202026-10%20-%20Bancadas%20e%20Lou%C3%A7as.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 16,
-      "name": "16. Torre 3 - 2026-10 - Cerâmica.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/16.%20Torre%203%20-%202026-10%20-%20Cer%C3%A2mica.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 17,
-      "name": "17. Torre 3 - 2026-10 - Forros.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/17.%20Torre%203%20-%202026-10%20-%20Forros.jpeg"
-    },
-    {
-      "obra": "MAISON",
-      "tipo": "fotos_andamento",
-      "ordem": 18,
-      "name": "18. Torre 3 - 2026-10 - Portas.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MAISON/fotos_andamento/18.%20Torre%203%20-%202026-10%20-%20Portas.jpeg"
     },
     {
       "obra": "MARISTA",
