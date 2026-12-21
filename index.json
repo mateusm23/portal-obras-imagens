@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-21T23:19:26+00:00",
+  "gerado_em": "2026-12-21T23:21:18+00:00",
   "repo": "mateusm23/portal-obras-imagens",
   "branch": "main",
-  "total": 346,
+  "total": 334,
   "arquivos": [
     {
       "obra": "AURA",
@@ -2229,90 +2229,6 @@
       "ordem": 1,
       "name": "recorte_819x415.png",
       "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/foto_capa/recorte_819x415.png"
-    },
-    {
-      "obra": "PAULISTANO",
-      "tipo": "fotos_andamento",
-      "ordem": 1,
-      "name": "01. Obra - 2026-10 - Tapume.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/01.%20Obra%20-%202026-10%20-%20Tapume.jpeg"
-    },
-    {
-      "obra": "PAULISTANO",
-      "tipo": "fotos_andamento",
-      "ordem": 2,
-      "name": "02. Obra - 2026-10 - Tapume.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/02.%20Obra%20-%202026-10%20-%20Tapume.jpeg"
-    },
-    {
-      "obra": "PAULISTANO",
-      "tipo": "fotos_andamento",
-      "ordem": 3,
-      "name": "03. - Fundação - 2026-10 - Visão Geral.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/03.%20-%20Funda%C3%A7%C3%A3o%20-%202026-10%20-%20Vis%C3%A3o%20Geral.jpeg"
-    },
-    {
-      "obra": "PAULISTANO",
-      "tipo": "fotos_andamento",
-      "ordem": 4,
-      "name": "04. - Fundação - 2026-10 -Escavação da Estaca.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/04.%20-%20Funda%C3%A7%C3%A3o%20-%202026-10%20-Escava%C3%A7%C3%A3o%20da%20Estaca.jpeg"
-    },
-    {
-      "obra": "PAULISTANO",
-      "tipo": "fotos_andamento",
-      "ordem": 5,
-      "name": "05. - Fundação - 2026-10 -Escavação da Estaca.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/05.%20-%20Funda%C3%A7%C3%A3o%20-%202026-10%20-Escava%C3%A7%C3%A3o%20da%20Estaca.jpeg"
-    },
-    {
-      "obra": "PAULISTANO",
-      "tipo": "fotos_andamento",
-      "ordem": 6,
-      "name": "06. - Fundação - 2026-10 -Aramcaça da Estaca.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/06.%20-%20Funda%C3%A7%C3%A3o%20-%202026-10%20-Aramca%C3%A7a%20da%20Estaca.jpeg"
-    },
-    {
-      "obra": "PAULISTANO",
-      "tipo": "fotos_andamento",
-      "ordem": 7,
-      "name": "07. - Fundação - 2026-10 -Desarenação da Estaca.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/07.%20-%20Funda%C3%A7%C3%A3o%20-%202026-10%20-Desarena%C3%A7%C3%A3o%20da%20Estaca.jpeg"
-    },
-    {
-      "obra": "PAULISTANO",
-      "tipo": "fotos_andamento",
-      "ordem": 8,
-      "name": "08. - Fundação - 2026-10 -Concretagem da Estaca.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/08.%20-%20Funda%C3%A7%C3%A3o%20-%202026-10%20-Concretagem%20da%20Estaca.jpeg"
-    },
-    {
-      "obra": "PAULISTANO",
-      "tipo": "fotos_andamento",
-      "ordem": 9,
-      "name": "09. - Canteiro - 2026-10 - Visão Geral.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/09.%20-%20Canteiro%20-%202026-10%20-%20Vis%C3%A3o%20Geral.jpeg"
-    },
-    {
-      "obra": "PAULISTANO",
-      "tipo": "fotos_andamento",
-      "ordem": 10,
-      "name": "10. - Canteiro - 2026-10 - Refeitório.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/10.%20-%20Canteiro%20-%202026-10%20-%20Refeit%C3%B3rio.jpeg"
-    },
-    {
-      "obra": "PAULISTANO",
-      "tipo": "fotos_andamento",
-      "ordem": 11,
-      "name": "11. - Canteiro - 2026-10 - Banheiros.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/11.%20-%20Canteiro%20-%202026-10%20-%20Banheiros.jpeg"
-    },
-    {
-      "obra": "PAULISTANO",
-      "tipo": "fotos_andamento",
-      "ordem": 12,
-      "name": "12. - Canteiro - 2026-10 - Banheiros.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/PAULISTANO/fotos_andamento/12.%20-%20Canteiro%20-%202026-10%20-%20Banheiros.jpeg"
     },
     {
       "obra": "QUEBEC",
