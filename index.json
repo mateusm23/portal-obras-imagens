@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-22T10:45:36+00:00",
+  "gerado_em": "2026-12-22T19:45:35+00:00",
   "repo": "mateusm23/portal-obras-imagens",
   "branch": "main",
-  "total": 346,
+  "total": 328,
   "arquivos": [
     {
       "obra": "AURA",
@@ -1396,132 +1396,6 @@
       "ordem": 1,
       "name": "recorte_983x498.png",
       "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/foto_capa/recorte_983x498.png"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 1,
-      "name": "01. Área Comum - 2026-10 - Piscina.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/01.%20%C3%81rea%20Comum%20-%202026-10%20-%20Piscina.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 2,
-      "name": "02. Área Comum - 2026-10 - ADM.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/02.%20%C3%81rea%20Comum%20-%202026-10%20-%20ADM.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 3,
-      "name": "03. Área Comum - 2026-10 -Coworking.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/03.%20%C3%81rea%20Comum%20-%202026-10%20-Coworking.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 4,
-      "name": "04. Área Comum - 2026-10 - Infra.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/04.%20%C3%81rea%20Comum%20-%202026-10%20-%20Infra.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 5,
-      "name": "05. Torre 1 - 2026-10 - Visão Geral.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/05.%20Torre%201%20-%202026-10%20-%20Vis%C3%A3o%20Geral.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 6,
-      "name": "06. Torre 1 - 2026-10 - Bancada.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/06.%20Torre%201%20-%202026-10%20-%20Bancada.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 7,
-      "name": "07. Torre 1 - 2026-10 - Louça.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/07.%20Torre%201%20-%202026-10%20-%20Lou%C3%A7a.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 8,
-      "name": "08. Torre 1 - 2026-10 - Pintura.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/08.%20Torre%201%20-%202026-10%20-%20Pintura.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 9,
-      "name": "09. Torre 2 - 2026-10 - Selador.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/09.%20Torre%202%20-%202026-10%20-%20Selador.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 10,
-      "name": "10. Torre 2 - 2026-10 - Elevador.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/10.%20Torre%202%20-%202026-10%20-%20Elevador.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 11,
-      "name": "11. Torre 2 - 2026-10 - Bancada.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/11.%20Torre%202%20-%202026-10%20-%20Bancada.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 12,
-      "name": "12. Torre 2 - 2026-10 - Bancada.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/12.%20Torre%202%20-%202026-10%20-%20Bancada.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 13,
-      "name": "13. Torre 3 - 2026-10 - Reboco de Fachada.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/13.%20Torre%203%20-%202026-10%20-%20Reboco%20de%20Fachada.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 14,
-      "name": "14. Torre 3 - 2026-10 - Reboco de Fachada.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/14.%20Torre%203%20-%202026-10%20-%20Reboco%20de%20Fachada.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 15,
-      "name": "15. Torre 3 - 2026-10 - Reboco de Sacada.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/15.%20Torre%203%20-%202026-10%20-%20Reboco%20de%20Sacada.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 16,
-      "name": "16. Torre 3 - 2026-10 - Gesso Liso.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/16.%20Torre%203%20-%202026-10%20-%20Gesso%20Liso.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 17,
-      "name": "17. Torre 3 - 2026-10 - Gesso Liso.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/17.%20Torre%203%20-%202026-10%20-%20Gesso%20Liso.jpeg"
-    },
-    {
-      "obra": "LIVERPOOL",
-      "tipo": "fotos_andamento",
-      "ordem": 18,
-      "name": "18. Torre 3 - 2026-10 - Gesso Liso.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/LIVERPOOL/fotos_andamento/18.%20Torre%203%20-%202026-10%20-%20Gesso%20Liso.jpeg"
     },
     {
       "obra": "LONDRES",
