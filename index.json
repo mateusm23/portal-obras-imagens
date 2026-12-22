@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-22T10:42:26+00:00",
+  "gerado_em": "2026-12-22T10:43:03+00:00",
   "repo": "mateusm23/portal-obras-imagens",
   "branch": "main",
-  "total": 343,
+  "total": 334,
   "arquivos": [
     {
       "obra": "AURA",
@@ -1851,69 +1851,6 @@
       "ordem": 1,
       "name": "recorte_1920x973.png",
       "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MARISTA/foto_capa/recorte_1920x973.png"
-    },
-    {
-      "obra": "MARISTA",
-      "tipo": "fotos_andamento",
-      "ordem": 1,
-      "name": "04 - MONTAGEM DE ARMAÇÃO DA LAJE 1° PVTO.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MARISTA/fotos_andamento/04%20-%20MONTAGEM%20DE%20ARMA%C3%87%C3%83O%20DA%20LAJE%201%C2%B0%20PVTO.jpeg"
-    },
-    {
-      "obra": "MARISTA",
-      "tipo": "fotos_andamento",
-      "ordem": 2,
-      "name": "05 - MONTAGEM DE FORMA DO 1° PVTO.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MARISTA/fotos_andamento/05%20-%20MONTAGEM%20DE%20FORMA%20DO%201%C2%B0%20PVTO.jpeg"
-    },
-    {
-      "obra": "MARISTA",
-      "tipo": "fotos_andamento",
-      "ordem": 3,
-      "name": "06 - MONTAGEM DE FORMA DO 1° PVTO.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MARISTA/fotos_andamento/06%20-%20MONTAGEM%20DE%20FORMA%20DO%201%C2%B0%20PVTO.jpeg"
-    },
-    {
-      "obra": "MARISTA",
-      "tipo": "fotos_andamento",
-      "ordem": 4,
-      "name": "07 - MONTAGEM DE FORMA DO 1° PVTO.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MARISTA/fotos_andamento/07%20-%20MONTAGEM%20DE%20FORMA%20DO%201%C2%B0%20PVTO.jpeg"
-    },
-    {
-      "obra": "MARISTA",
-      "tipo": "fotos_andamento",
-      "ordem": 5,
-      "name": "08 - MONTAGEM DE FORMA DA RAMPA DE ACESSO.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MARISTA/fotos_andamento/08%20-%20MONTAGEM%20DE%20FORMA%20DA%20RAMPA%20DE%20ACESSO.jpeg"
-    },
-    {
-      "obra": "MARISTA",
-      "tipo": "fotos_andamento",
-      "ordem": 6,
-      "name": "09 - MONTAGEM DE FORMA DO 1° PVTO.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MARISTA/fotos_andamento/09%20-%20MONTAGEM%20DE%20FORMA%20DO%201%C2%B0%20PVTO.jpeg"
-    },
-    {
-      "obra": "MARISTA",
-      "tipo": "fotos_andamento",
-      "ordem": 7,
-      "name": "10 - MONTAGEM DE FORMA DO 1° PAVTO.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MARISTA/fotos_andamento/10%20-%20MONTAGEM%20DE%20FORMA%20DO%201%C2%B0%20PAVTO.jpeg"
-    },
-    {
-      "obra": "MARISTA",
-      "tipo": "fotos_andamento",
-      "ordem": 8,
-      "name": "11 - CONCRETAGEM DA RAMPA 1° PVTO.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MARISTA/fotos_andamento/11%20-%20CONCRETAGEM%20DA%20RAMPA%201%C2%B0%20PVTO.jpeg"
-    },
-    {
-      "obra": "MARISTA",
-      "tipo": "fotos_andamento",
-      "ordem": 9,
-      "name": "12 MARCAÇÃO DA LAJE DO 1° PVTO.jpeg",
-      "url": "https://raw.githubusercontent.com/mateusm23/portal-obras-imagens/main/Obras/MARISTA/fotos_andamento/12%20MARCA%C3%87%C3%83O%20DA%20LAJE%20DO%201%C2%B0%20PVTO.jpeg"
     },
     {
       "obra": "MERCEDES",
